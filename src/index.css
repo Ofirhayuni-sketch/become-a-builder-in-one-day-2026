@@ -1,13 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700&display=swap');
 @import "tailwindcss";
+
+:root {
+  --pango-blue: hsl(221 83% 53%);
+  --pango-blue-dark: hsl(221 83% 40%);
+  --pango-blue-light: hsl(221 83% 95%);
+  --pango-white: hsl(0 0% 100%);
+  --pango-bg: hsl(214 34% 97%);
+  --pango-bg-alt: hsl(220 14% 96%);
+  --pango-text-primary: hsl(214 63% 20%);
+  --pango-text-secondary: hsl(214 23% 45%);
+  --pango-text-muted: hsl(214 15% 65%);
+  --accent-teal: hsl(162 56% 43%);
+  --accent-coral: hsl(4 85% 65%);
+  --border-light: hsl(220 13% 90%);
+}
 
 html,
 body,
 #root {
   height: 100%;
   margin: 0;
-  background-color: #121212;
-  color: #eaeaea;
-  font-family: "Inter", system-ui, sans-serif;
+  background-color: #F8FAFC;
+  color: #1E3A5F;
+  font-family: "Rubik", "Roboto", system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
